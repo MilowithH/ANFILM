@@ -1,0 +1,79 @@
+body{
+    background: white;
+}
+img.a{
+    margin-left: 3%;
+    margin-top: 1%;
+}
+nav{
+    margin-top: -1%;
+}
+a.nav-link{
+    margin-top: -5.5%;
+    font-size: 22.5px;
+    color: rgb(0, 2, 27);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+a.nav-link:hover{
+    color: rgb(245, 0, 0);
+}
+div.a{
+    cursor: pointer;
+    margin-left: 4%;
+    margin-top: -2%;
+    color: white;
+}
+h1{
+    font-size: 25px;
+    color: rgb(0, 0, 87);
+}
+h1:hover{
+    font-size: 25px;
+    color: rgb(66, 0, 66);
+}
+h3{
+    text-align: center;
+    margin-left: 13%;
+}
+#pantalla{
+    display: flex;
+    background-image: url(contenido\ educativo.jpg);
+    background-size: 500vh;
+}
+div.fondo{
+    margin-left: 0%;
+}
+div.navs{
+    text-align: center;
+}
+h2{
+    color:rgb(0, 255, 157)
+}
+h3{
+    cursor: pointer;
+    margin-left: 5%;
+    margin-top: 2%;
+    color: rgb(0, 0, 87) ;
+    text-align: center;
+    margin-right: 100%;
+}
+div.amigos{
+    text-align: center;
+    overflow-y:auto ;
+}
+h1.b{
+    cursor: pointer;
+    color: rgb(0, 0, 87);
+    margin-left: 3%;
+    font-size: 35px;
+}
+h1.b:hover{
+    transform: 1.1,5;
+}
+img.icon{
+    margin-top: -10%;
+    cursor: pointer;
+}
+img.icon:hover{
+    transform: scale(1.2);
+}

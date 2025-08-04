@@ -1,0 +1,42 @@
+body{
+    background: rgb(0, 2, 27);
+}
+img.a{
+    margin-left: 3%;
+}
+a.nav-link{
+    margin-top: -5.5%;
+    font-size: 22.5px;
+    color: azure;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+a.nav-link:hover{
+    color: rgb(0, 255, 179);
+}
+div.a{
+    cursor: pointer;
+    margin-left: 4%;
+    margin-top: -2%;
+    color: azure;
+}
+h1{
+    font-size: 25px;
+    color: rgb(102, 102, 105);
+}
+
+div.integrantes{
+    
+    margin-left: 6%;
+    cursor: pointer;
+}
+p{
+    color: azure;
+    text-align: right;
+    margin-top: -20%;
+}
+img{
+    margin-left: 40%;
+}
+h3{
+    color: azure;
+}

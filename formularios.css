@@ -1,0 +1,76 @@
+body{
+    background: rgb(0, 2, 27) 
+}
+#pantalla{
+    display: flex;
+    background-image: url(anfilmformulario2.jpg);
+    background-size: 250vh;
+    margin-top: -2%;
+}
+a.nav-link{
+    margin-top: -5.5%;
+    font-size: 22.5px;
+    color: azure;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+a.nav-link:hover{
+    color: rgb(0, 255, 179);
+}
+
+div.b{
+    margin-left: 35%;
+    width: 30%;
+    height: 100vh;
+}
+
+h1{
+    text-align: center;
+    font-size: 40px;
+    color:rgb(0, 255, 179);
+    cursor: pointer;
+}
+input{
+    color: rgba(240, 255, 255, 0.13);
+    font-size: 20px;
+    background:rgb(0, 2, 27) ;
+    width: 300px;
+    height: 35px;
+    border: 3px solid rgb(0, 255, 179);
+    border-radius: 10px;
+}
+input:hover{
+    color: rgb(0, 2, 27) ;
+    font-size: 15px;
+    background:none ;
+    width: 300px;
+    height: 35px;
+    border: 3px solid rgb(0, 255, 179) ;
+    border-radius: 10px;
+}
+::placeholder{
+    color: azure;
+}
+select{
+    width: 200px;
+    height: 25px;
+    border: 1px solid rgb(226, 71, 71);
+    border-radius: 10px;
+    font-style: italic;
+    color: rgb(0, 255, 179);
+}
+button{
+    cursor: pointer;
+    background:rgb(0, 2, 27) ;
+    color: azure;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 2px solid rgb(0, 255, 179) ;
+    border-radius: 10px;
+}
+button:hover{
+    cursor: pointer;
+    background:none ;
+    color: rgb(0, 255, 179);
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
